@@ -1,0 +1,24 @@
+/* index.css or App.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Clash Display और Clash Grotesk के लिए फ़ॉन्ट फ़ेस (उदाहरण) */
+/* सुनिश्चित करें कि आपने फ़ॉन्ट फ़ाइलें अपने प्रोजेक्ट में सही ढंग से जोड़ ली हैं */
+
+/*  */
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
